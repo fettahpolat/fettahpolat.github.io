@@ -34,8 +34,8 @@
     {
       "slug": "ekstre-takip",
       "repo": "ekstre-takip",
-      "title": "Ekstre Takip",
-      "subtitle": "Muhasebe ve Finansal Süreç Otomasyonu",
+      "title": "Muhasebe Otomasyon",
+      "subtitle": "Cari Hesap, Ekstre ve Finansal Süreç Yönetimi",
       "category": "finance",
       "is_github_pages": true,
       "featured": true,
@@ -44,15 +44,15 @@
       "path": "/ekstre-takip/",
       "github_url": "https://github.com/fettahpolat/ekstre-takip",
       "cover": "./assets/img/module-ekstre-takip.jpg",
-      "summary": "Kredi kartı ekstreleri, ek hesap (KMH) ve cari hesap takibini uçtan uca otomatikleştiren web tabanlı iç sistem. Günlük faiz, KKDF/BSMV analizi, belge arşivi ve Excel çıktısı sunar.",
+      "summary": "Kredi kartı ekstreleri, banka hesap hareketleri ve cari hesap takibini uçtan uca otomatikleştiren web tabanlı ön muhasebe sistemi. Ödeme takvimi, belge arşivi ve Excel raporlama sunar.",
       "details": [
-        "Kesim ve son ödeme hatırlatmaları ile kredi kartı ve KMH günlük faiz / vergi (KKDF + BSMV) hesap motoru.",
+        "Hesap kesim ve son ödeme tarihi hatırlatmaları ile dönem bazlı gider, ödeme ve nakit akış takibi.",
         "Cari hesap ve para hareketleri takibi; dosya, metin ve Excel satırları için kontrollü gelen kutusu.",
         "Tekilleştirilmiş dekont/ekstre belge arşivi ve raporlama dışa aktarımları.",
         "Supabase Auth + PostgreSQL RLS kuralları ve otomatik test paketi ile doğrulanmış hesaplama çekirdeği."
       ],
       "stack": ["JavaScript", "HTML / CSS", "Supabase", "PostgreSQL · RLS"],
-      "laravel_module": "Modules\\EkstreTakip"
+      "laravel_module": "Modules\\MuhasebeOtomasyon"
     },
     {
       "slug": "kurumsal-cms-projeleri",
