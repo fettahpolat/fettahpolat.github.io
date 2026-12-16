@@ -74,7 +74,7 @@ function renderQuickLauncher() {
 
   const liveModules = state.allModules.filter((m) => m.is_github_pages);
   if (countEl) {
-    countEl.textContent = `${liveModules.length} aktif modül`;
+    countEl.textContent = `${liveModules.length} canlı uygulama`;
   }
 
   container.innerHTML = liveModules
@@ -162,11 +162,11 @@ function renderModulesGrid() {
               <div class="module-actions">
                 ${
                   liveUrl
-                    ? `<a class="btn btn-primary btn-sm" href="${escapeHtml(liveUrl)}" target="_blank" rel="noopener noreferrer" id="launch-${escapeHtml(mod.slug)}">Modülü Aç ${ICONS.arrowUpRight}</a>`
+                    ? `<a class="btn btn-primary btn-sm" href="${escapeHtml(liveUrl)}" target="_blank" rel="noopener noreferrer" id="launch-${escapeHtml(mod.slug)}">Uygulamayı Aç ${ICONS.arrowUpRight}</a>`
                     : ''
                 }
                 <button type="button" class="btn btn-secondary btn-sm" data-drawer-slug="${escapeHtml(mod.slug)}" id="details-${escapeHtml(mod.slug)}">
-                  ${ICONS.layers} Mimari &amp; Detay
+                  ${ICONS.layers} Detaylar
                 </button>
               </div>
               ${
@@ -237,7 +237,10 @@ function openDrawer(slug) {
     ${mod.cover ? `<div class="drawer-cover"><img src="${escapeHtml(mod.cover)}" alt="${escapeHtml(mod.title)}" /></div>` : ''}
     <div class="module-meta-top">
       <span class="module-slug">${escapeHtml(mod.path || `/${mod.slug}`)}</span>
-      <span class="arch-row-model">${escapeHtml(mod.laravel_module || 'Modules\\Custom')}</span>
+      <span class="module-status ${mod.is_github_pages ? '' : 'completed'}">
+        ${mod.is_github_pages ? '<span class="status-dot" aria-hidden="true"></span>' : ''}
+        ${escapeHtml(mod.status)} · ${escapeHtml(mod.year)}
+      </span>
     </div>
     <p class="module-desc" style="margin-top: 10px;">${escapeHtml(mod.summary)}</p>
     <h4 style="font-family: var(--font-ui); font-size: 0.84rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); margin-top: 16px;">Öne Çıkan Özellikler</h4>
@@ -258,7 +261,7 @@ function openDrawer(slug) {
   footerEl.innerHTML = `
     ${
       liveUrl
-        ? `<a class="btn btn-primary" href="${escapeHtml(liveUrl)}" target="_blank" rel="noopener noreferrer">Canlı Modülü Aç ${ICONS.arrowUpRight}</a>`
+        ? `<a class="btn btn-primary" href="${escapeHtml(liveUrl)}" target="_blank" rel="noopener noreferrer">Uygulamayı Aç ${ICONS.arrowUpRight}</a>`
         : ''
     }
     ${
@@ -463,6 +466,34 @@ function initInteractions() {
       }
     });
   }
+
+  const phoneWrap = document.getElementById('contact-phone-wrap');
+  const phoneTrigger = document.getElementById('phone-menu-trigger');
+  const phoneMenu = document.getElementById('phone-actions-menu');
+  if (phoneWrap && phoneTrigger && phoneMenu) {
+    const setPhoneMenuOpen = (open) => {
+      phoneWrap.classList.toggle('open', open);
+      phoneTrigger.setAttribute('aria-expanded', String(open));
+      phoneMenu.hidden = !open;
+    };
+
+    phoneTrigger.addEventListener('click', () => {
+      setPhoneMenuOpen(phoneMenu.hidden);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!phoneMenu.hidden && !phoneWrap.contains(e.target)) {
+        setPhoneMenuOpen(false);
+      }
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !phoneMenu.hidden) {
+        setPhoneMenuOpen(false);
+        phoneTrigger.focus();
+      }
+    });
+  }
 }
 
 /* ================= BOOTSTRAP ================= */
@@ -489,8 +520,8 @@ async function boot() {
     const syncEl = document.getElementById('github-sync-status');
     if (syncEl) {
       syncEl.innerHTML = syncResult.synced
-        ? `<span class="status-dot" aria-hidden="true"></span> GitHub Pages canlı senkronize (${syncResult.totalPages} uygulama)`
-        : `Yerel model verisi (${syncResult.totalPages} uygulama)`;
+        ? `<span class="status-dot" aria-hidden="true"></span> GitHub ile güncel (${syncResult.totalPages} canlı uygulama)`
+        : `Kayıtlı proje listesi (${syncResult.totalPages} uygulama)`;
     }
 
     renderQuickLauncher();

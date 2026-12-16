@@ -67,7 +67,7 @@ export async function syncGitHubPages(curatedItems) {
           title: repo.name
             .replace(/[-_]+/g, ' ')
             .replace(/\b\w/g, (c) => c.toUpperCase()),
-          subtitle: 'GitHub Pages Modülü',
+          subtitle: 'Canlı Web Uygulaması',
           category: 'pages',
           is_github_pages: true,
           featured: false,
@@ -75,7 +75,7 @@ export async function syncGitHubPages(curatedItems) {
           status: 'Yayında',
           path: `/${repo.name}/`,
           github_url: repo.html_url,
-          summary: repo.description || 'GitHub Pages üzerinden canlı yayınlanan bağımsız web modülü.',
+          summary: repo.description || 'GitHub Pages üzerinde yayında olan web uygulaması.',
           details: [
             repo.description || 'GitHub Pages üzerinde barındırılan web uygulaması.',
             `Birincil dil: ${repo.language || 'Web'}`,

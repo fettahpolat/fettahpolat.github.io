@@ -1165,6 +1165,96 @@ button {
   color: var(--ink-primary);
 }
 
+.contact-phone-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-phone-trigger {
+  width: 100%;
+  font-family: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.contact-phone-wrap.open .contact-phone-trigger {
+  border-color: var(--border-strong);
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  transform: none;
+}
+
+.contact-phone-val {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-phone-chevron {
+  color: var(--ink-muted);
+  transition: transform 0.2s var(--ease-out);
+  flex-shrink: 0;
+}
+
+.contact-phone-wrap.open .contact-phone-chevron {
+  transform: rotate(180deg);
+}
+
+.contact-phone-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-strong);
+  border-top: 1px dashed var(--border-hairline);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.contact-phone-actions[hidden] {
+  display: none;
+}
+
+.contact-phone-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease-out);
+}
+
+.contact-phone-action:hover {
+  transform: translateY(-1px);
+}
+
+.contact-phone-action--wa {
+  background: var(--status-live-soft);
+  color: var(--status-live);
+  border-color: hsla(156, 54%, 31%, 0.22);
+}
+
+.contact-phone-action--wa:hover {
+  border-color: var(--status-live);
+}
+
+.contact-phone-action--call {
+  background: var(--accent-primary-soft);
+  color: var(--accent-primary);
+  border-color: hsla(198, 68%, 24%, 0.22);
+}
+
+.contact-phone-action--call:hover {
+  border-color: var(--accent-primary);
+}
+
 .site-footer {
   padding-block: 28px 40px;
   border-top: 1px solid var(--border-hairline);
@@ -1403,5 +1493,11 @@ button {
 
   .module-body {
     padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-phone-actions {
+    grid-template-columns: 1fr;
   }
 }

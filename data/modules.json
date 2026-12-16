@@ -2,7 +2,7 @@
   "$schema": "laravel-model:ModuleCollection",
   "categories": [
     { "id": "all", "label": "Tümü" },
-    { "id": "pages", "label": "Canlı Modüller (Pages)" },
+    { "id": "pages", "label": "Canlı Uygulamalar" },
     { "id": "edtech", "label": "Eğitim Teknolojileri" },
     { "id": "finance", "label": "Finans & Otomasyon" },
     { "id": "cms", "label": "Kurumsal CMS" }

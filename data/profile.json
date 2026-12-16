@@ -9,15 +9,16 @@
   "hero_lead": "Fırat Üniversitesi Bilgisayar Mühendisliği mezunuyum. Kurum içi süreçleri dijitalleştiren web platformları, süreç otomasyon araçları ve uygulamalı kodlama-robotik müfredatları tasarlayıp geliştiriyorum.",
   "about_paragraphs": [
     "2018’den bu yana yazılım geliştirme, donanım ve bilişim eğitimi alanlarında çalışıyorum. Meslek lisesi ve BİLSEM’deki bilişim öğretmenliği deneyimimin ardından Küçükçekmece Belediyesi’nde ilkokul öğrencilerine yönelik kodlama, robotik ve tasarım odaklı düşünme müfredatlarını tasarlayıp uyguluyorum.",
-    "fettahpolat.dev; tüm dijital çalışmalarımı, bağımsız GitHub Pages web uygulamalarımı ve mühendislik notlarımı tek bir çekirdek çatı altında toplayan modüler merkezimdir. Mimari, ileride Laravel tabanlı bir CMS yapısına sorunsuz taşınabilecek biçimde veri modellerinden ayrıştırılmıştır."
+    "fettahpolat.dev; tüm yazılım çalışmalarımı, yayındaki web uygulamalarımı ve teknik notlarımı tek çatı altında topladığım kişisel çalışma alanımdır. Altyapı, ileride Laravel tabanlı bir yönetim paneline sorunsuz taşınabilecek biçimde içerik ve arayüz katmanları ayrı tutularak kurgulanmıştır."
   ],
-  "location": "Beylikdüzü, İstanbul",
+  "location": "İstanbul",
   "photo": "./assets/img/fettah-polat.jpg",
   "cv_pdf": "./assets/docs/Fettah_Polat_CV.pdf",
   "contacts": {
     "email": "fettah820@gmail.com",
     "phone": "0507 857 09 84",
     "phone_href": "tel:+905078570984",
+    "whatsapp_href": "https://wa.me/905078570984",
     "linkedin": "https://www.linkedin.com/in/fettahpolat/",
     "linkedin_label": "linkedin.com/in/fettahpolat",
     "github": "https://github.com/fettahpolat",
