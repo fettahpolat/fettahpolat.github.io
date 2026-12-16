@@ -1,0 +1,35 @@
+{
+  "$schema": "laravel-model:SkillGroupCollection",
+  "groups": [
+    {
+      "code": "01",
+      "title": "Programlama",
+      "items": ["Python", "C", "C#", "Java", "JavaScript", "PHP", "OOP & Fonksiyonel Programlama"]
+    },
+    {
+      "code": "02",
+      "title": "Web ve Veritabanı",
+      "items": ["HTML", "CSS", "ASP.NET MVC", "CMS Geliştirme", "MySQL", "MS SQL Server", "Supabase", "Git"]
+    },
+    {
+      "code": "03",
+      "title": "Eğitim Teknolojileri",
+      "items": ["Scratch", "Robotik Kodlama", "Arduino", "Yapay Zekâ Uygulamaları", "Dijital Ders Materyali"]
+    },
+    {
+      "code": "04",
+      "title": "Eğitim ve Proje Yönetimi",
+      "items": ["Müfredat Geliştirme", "Atölye Tasarımı", "Proje Tabanlı Öğretim", "AB Proje Döngüsü"]
+    },
+    {
+      "code": "05",
+      "title": "Donanım ve Ağ",
+      "items": ["Bilgisayar Donanımı (İleri)", "Arıza Tespiti", "Elektronik Onarım", "Ağ ve Soket Programlama"]
+    },
+    {
+      "code": "06",
+      "title": "Görsel Tasarım",
+      "items": ["Adobe Photoshop", "Adobe Illustrator", "Eğitim Materyali Tasarımı", "Kurumsal Arayüz"]
+    }
+  ]
+}

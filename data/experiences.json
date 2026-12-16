@@ -1,0 +1,77 @@
+{
+  "$schema": "laravel-model:ExperienceCollection",
+  "items": [
+    {
+      "id": "kucukcekmece-belediyesi",
+      "period": "Mar 2025 – Halen",
+      "badge": "Aktif",
+      "track": "education",
+      "role": "Robotik ve Bilgisayar Eğitmeni",
+      "organization": "Küçükçekmece Belediyesi · Çocuk Üniversitesi ve Halkalı Bilgi Evi",
+      "bullets": [
+        "Dijital Dünya, Algoritma, Scratch ile Kodlama, Robotik ve Tasarım Odaklı Düşünme derslerinin müfredatını ve dijital materyallerini tasarlayıp uyguluyorum.",
+        "Kurum öğretmenlerinin ortak kullandığı, rol ve yetki tabanlı Ders Atölyesi web platformunu geliştirerek sınıf yönetimi, yoklama, tahta sunumu ve raporlama süreçlerini dijitalleştirdim.",
+        "Proje tabanlı atölye çalışmalarıyla öğrencilerin algoritmik düşünme ve problem çözme becerilerini geliştiriyor; öğrenci takımlarını robotik ve teknoloji yarışmalarına hazırlıyorum."
+      ]
+    },
+    {
+      "id": "final-koleji",
+      "period": "Şub – Haz 2026",
+      "badge": "Yarı zamanlı",
+      "track": "education",
+      "role": "Bilgisayar Eğitmeni",
+      "organization": "Final Koleji",
+      "bullets": [
+        "Farklı sınıf düzeylerine yönelik bilgisayar bilimi ve kodlama derslerini planlayıp yürüttüm; içerik ve uygulamalı etkinlikleri yaş gruplarına göre uyarladım."
+      ]
+    },
+    {
+      "id": "germba-insaat",
+      "period": "Eki 2024 – Eyl 2026",
+      "badge": "Yarı zamanlı",
+      "track": "engineering",
+      "role": "Finansman Koordinatörü",
+      "organization": "Germba İnşaat",
+      "bullets": [
+        "Şantiye bazlı cari hesap, hakediş ve ödeme süreçlerini koordine ettim.",
+        "Ön muhasebe ve ekstre takibini otomatikleştiren web tabanlı iç yazılım sistemleri geliştirerek raporlama hızını artırdım.",
+        "Şirketin yönetim panelli, CMS tabanlı kurumsal web sitesini tasarlayıp yayına aldım."
+      ]
+    },
+    {
+      "id": "dogubayazit-bilsem",
+      "period": "Eyl 2023 – Şub 2024",
+      "badge": "Görevlendirme",
+      "track": "education",
+      "role": "Bilişim Teknolojileri Öğretmeni",
+      "organization": "Doğubayazıt Bilim ve Sanat Merkezi (BİLSEM)",
+      "bullets": [
+        "Destek, BYF ve ÖYG programlarında özel yetenekli öğrencilere bilişim teknolojileri eğitimi verdim.",
+        "Robotik Kodlama Atölyesi’nin eğitim planlamasını ve uygulamalı atölye derslerini yürüttüm."
+      ]
+    },
+    {
+      "id": "muhammed-celali-mtal",
+      "period": "Eyl 2022 – Haz 2024",
+      "badge": null,
+      "track": "education",
+      "role": "Bilişim Teknolojileri Öğretmeni",
+      "organization": "Muhammed Celali Mesleki ve Teknik Anadolu Lisesi",
+      "bullets": [
+        "Alanın tüm meslek derslerini yürüttüm: Programlama Temelleri, Nesne Tabanlı Programlama, Web ve Mobil Uygulama Geliştirme, Siber Güvenlik, Yapay Zekâ, Grafik ve Animasyon.",
+        "Uygulamalı laboratuvar dersleri ve proje çalışmalarıyla öğrencilerin mesleki yazılım yeterliliklerini destekledim."
+      ]
+    },
+    {
+      "id": "ozartun-bilgisayar",
+      "period": "Haz 2018 – Eyl 2020",
+      "badge": null,
+      "track": "engineering",
+      "role": "Bilgisayar Teknisyeni",
+      "organization": "Özartun Bilgisayar · Ağrı",
+      "bullets": [
+        "Bilgisayar donanımı arıza tespiti, elektronik/donanımsal onarım, yazılım kurulumu ve satış sonrası teknik destek hizmetleri sundum."
+      ]
+    }
+  ]
+}

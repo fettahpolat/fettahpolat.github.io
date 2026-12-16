@@ -1,0 +1,80 @@
+{
+  "$schema": "laravel-model:ModuleCollection",
+  "categories": [
+    { "id": "all", "label": "Tümü" },
+    { "id": "pages", "label": "Canlı Modüller (Pages)" },
+    { "id": "edtech", "label": "Eğitim Teknolojileri" },
+    { "id": "finance", "label": "Finans & Otomasyon" },
+    { "id": "cms", "label": "Kurumsal CMS" }
+  ],
+  "items": [
+    {
+      "slug": "ders-atolyesi",
+      "repo": "ders-atolyesi",
+      "title": "Ders Atölyesi",
+      "subtitle": "Eğitim Yönetim ve Müfredat Platformu",
+      "category": "edtech",
+      "is_github_pages": true,
+      "featured": true,
+      "year": "2026",
+      "status": "Yayında",
+      "path": "/ders-atolyesi/",
+      "github_url": "https://github.com/fettahpolat/ders-atolyesi",
+      "cover": "./assets/img/module-ders-atolyesi.jpg",
+      "summary": "Çok öğretmenli, rol ve yetki tabanlı web ders platformu. Akıllı tahta sunumları, sınıf yönetimi, yoklama, öğrenci portfolyosu ve raporlama modüllerini tek arayüzde birleştirir.",
+      "details": [
+        "Kurum öğretmenlerinin ortak kullanımına yönelik rol ve yetki tabanlı yönetim paneli.",
+        "Aktif müfredat ve öğretmen taslakları için çift hatlı yayınlama ve arşivleme altyapısı.",
+        "Sınıf yönetimi, yoklama, Excel toplu aktarım ve öğrenci hesap kasası modülleri.",
+        "Python tabanlı statik derleyici ve Supabase (PostgreSQL / RLS / RPC) veri katmanı."
+      ],
+      "stack": ["HTML / CSS / JS", "Python", "Supabase", "PostgreSQL · RLS"],
+      "laravel_module": "Modules\\DersAtolyesi"
+    },
+    {
+      "slug": "ekstre-takip",
+      "repo": "ekstre-takip",
+      "title": "Ekstre Takip",
+      "subtitle": "Muhasebe ve Finansal Süreç Otomasyonu",
+      "category": "finance",
+      "is_github_pages": true,
+      "featured": true,
+      "year": "2026",
+      "status": "Yayında",
+      "path": "/ekstre-takip/",
+      "github_url": "https://github.com/fettahpolat/ekstre-takip",
+      "cover": "./assets/img/module-ekstre-takip.jpg",
+      "summary": "Kredi kartı ekstreleri, ek hesap (KMH) ve cari hesap takibini uçtan uca otomatikleştiren web tabanlı iç sistem. Günlük faiz, KKDF/BSMV analizi, belge arşivi ve Excel çıktısı sunar.",
+      "details": [
+        "Kesim ve son ödeme hatırlatmaları ile kredi kartı ve KMH günlük faiz / vergi (KKDF + BSMV) hesap motoru.",
+        "Cari hesap ve para hareketleri takibi; dosya, metin ve Excel satırları için kontrollü gelen kutusu.",
+        "Tekilleştirilmiş dekont/ekstre belge arşivi ve raporlama dışa aktarımları.",
+        "Supabase Auth + PostgreSQL RLS kuralları ve otomatik test paketi ile doğrulanmış hesaplama çekirdeği."
+      ],
+      "stack": ["JavaScript", "HTML / CSS", "Supabase", "PostgreSQL · RLS"],
+      "laravel_module": "Modules\\EkstreTakip"
+    },
+    {
+      "slug": "kurumsal-cms-projeleri",
+      "repo": null,
+      "title": "Kurumsal Web ve CMS Projeleri",
+      "subtitle": "Yönetim Panelli Şirket ve Tanıtım Siteleri",
+      "category": "cms",
+      "is_github_pages": false,
+      "featured": true,
+      "year": "2022 – 2024",
+      "status": "Tamamlandı",
+      "path": null,
+      "github_url": null,
+      "cover": "./assets/img/module-kurumsal-cms.jpg",
+      "summary": "İnşaat ve hizmet sektörlerindeki kurumsal işletmeler için yönetim panelli, proje ve referans vitrinleri içeren, kolay güncellenebilir dinamik içerik yönetimli (CMS) web siteleri.",
+      "details": [
+        "Kurumsal kimliğe uyumlu, mobil öncelikli ve hızlı yüklenen arayüz tasarımı.",
+        "Teknik bilgi gerektirmeyen yönetim paneli üzerinden proje, referans ve sayfa içerik yönetimi.",
+        "SEO uyumlu sayfa hiyerarşisi ve uzun vadeli sürdürülebilir yayın mimarisi."
+      ],
+      "stack": ["CMS Geliştirme", "HTML / CSS / JS", "Yönetim Paneli", "Veritabanı"],
+      "laravel_module": "Modules\\CorporateCms"
+    }
+  ]
+}
