@@ -142,7 +142,7 @@ function renderModulesGrid() {
       return `
         <article class="module-card ${isWide ? 'wide' : ''}" id="module-card-${escapeHtml(mod.slug)}">
           <div class="module-media">
-            <img src="${escapeHtml(mod.cover)}" alt="${escapeHtml(mod.title)} — ${escapeHtml(mod.subtitle)}" loading="lazy" />
+            <img src="${escapeHtml(mod.cover)}" alt="${escapeHtml(mod.title)} — ${escapeHtml(mod.subtitle)}" width="1280" height="720" loading="lazy" decoding="async" />
           </div>
           <div class="module-body">
             <div class="module-meta-top">
@@ -234,7 +234,7 @@ function openDrawer(slug) {
 
   titleEl.textContent = mod.title;
   bodyEl.innerHTML = `
-    ${mod.cover ? `<div class="drawer-cover"><img src="${escapeHtml(mod.cover)}" alt="${escapeHtml(mod.title)}" /></div>` : ''}
+    ${mod.cover ? `<div class="drawer-cover"><img src="${escapeHtml(mod.cover)}" alt="${escapeHtml(mod.title)}" decoding="async" /></div>` : ''}
     <div class="module-meta-top">
       <span class="module-slug">${escapeHtml(mod.path || `/${mod.slug}`)}</span>
       <span class="module-status ${mod.is_github_pages ? '' : 'completed'}">
@@ -492,6 +492,23 @@ function initInteractions() {
         setPhoneMenuOpen(false);
         phoneTrigger.focus();
       }
+    });
+  }
+
+  const backToTopBtn = document.getElementById('back-to-top');
+  if (backToTopBtn) {
+    const syncBackToTop = () => {
+      const show = window.scrollY > 360;
+      backToTopBtn.classList.toggle('visible', show);
+      backToTopBtn.setAttribute('aria-hidden', String(!show));
+      backToTopBtn.tabIndex = show ? 0 : -1;
+    };
+
+    syncBackToTop();
+    window.addEventListener('scroll', syncBackToTop, { passive: true });
+    backToTopBtn.addEventListener('click', () => {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
     });
   }
 }
