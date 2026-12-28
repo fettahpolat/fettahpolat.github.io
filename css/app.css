@@ -112,20 +112,25 @@ button {
 }
 
 .brand-mark {
-  width: 32px;
-  height: 34px;
+  width: 30px;
+  height: 30px;
   flex: none;
   color: var(--ink-primary);
 }
 
 .brand-mark-accent {
   fill: var(--accent-copper);
-  transition: transform 0.25s var(--ease-out);
 }
 
-/* Bakır parça üzerine gelince yerine oturur */
-.brand:hover .brand-mark-accent {
-  transform: translateX(-3px);
+/* Bakır kare, üzerine gelince yazı imleci gibi yanıp söner */
+@media (prefers-reduced-motion: no-preference) {
+  .brand:hover .brand-mark-accent {
+    animation: imlec 1s steps(1) infinite;
+  }
+}
+
+@keyframes imlec {
+  50% { opacity: 0; }
 }
 
 .brand-text {
