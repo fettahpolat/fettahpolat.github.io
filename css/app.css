@@ -112,23 +112,20 @@ button {
 }
 
 .brand-mark {
-  width: 34px;
+  width: 32px;
   height: 34px;
-  border-radius: 8px;
-  background: var(--ink-primary);
-  color: var(--bg-canvas);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-serif);
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  flex: none;
+  color: var(--ink-primary);
+}
+
+.brand-mark-accent {
+  fill: var(--accent-copper);
   transition: transform 0.25s var(--ease-out);
 }
 
-.brand:hover .brand-mark {
-  transform: translateY(-1px);
+/* Bakır parça üzerine gelince yerine oturur */
+.brand:hover .brand-mark-accent {
+  transform: translateX(-3px);
 }
 
 .brand-text {
