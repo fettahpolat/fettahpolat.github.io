@@ -112,20 +112,28 @@ button {
 }
 
 .brand-mark {
-  width: 32px;
-  height: 34px;
+  width: 25px;
+  height: 37px;
   flex: none;
-  color: var(--ink-primary);
+  overflow: visible;
+  fill: none;
+  stroke: var(--ink-primary);
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform-origin: 36% 75%;
+  transition: transform 0.35s var(--ease-out);
 }
 
 .brand-mark-accent {
-  fill: var(--accent-copper);
-  transition: transform 0.25s var(--ease-out);
+  stroke: var(--accent-copper);
 }
 
-/* Bakır parça üzerine gelince yerine oturur */
-.brand:hover .brand-mark-accent {
-  transform: translateX(-3px);
+/* Logo bir anahtar (Fettah: açan); üzerine gelince kilitte döner gibi eğilir */
+@media (prefers-reduced-motion: no-preference) {
+  .brand:hover .brand-mark {
+    transform: rotate(-16deg);
+  }
 }
 
 .brand-text {
