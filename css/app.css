@@ -98,7 +98,7 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 70px;
+  height: 80px;
   gap: 20px;
 }
 
@@ -112,12 +112,12 @@ button {
 }
 
 .brand-mark {
-  width: 25px;
-  height: 37px;
+  width: 36px;
+  height: 53px;
   flex: none;
   overflow: visible;
   fill: none;
-  stroke: var(--ink-primary);
+  stroke: var(--accent-primary);
   stroke-width: 7;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -143,7 +143,7 @@ button {
 }
 
 .brand-name {
-  font-size: 0.96rem;
+  font-size: 1.2rem;
   color: var(--ink-primary);
 }
 
