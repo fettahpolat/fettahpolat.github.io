@@ -33,7 +33,7 @@
     },
     {
       "slug": "ekstre-takip",
-      "repo": "ekstre-takip",
+      "repo": "muhasebe-otomasyonu",
       "title": "Muhasebe Otomasyon",
       "subtitle": "Cari Hesap, Ekstre ve Finansal Süreç Yönetimi",
       "category": "finance",
@@ -41,8 +41,8 @@
       "featured": true,
       "year": "2026",
       "status": "Yayında",
-      "path": "/ekstre-takip/",
-      "github_url": "https://github.com/fettahpolat/ekstre-takip",
+      "url": "https://muhasebe.fettahpolat.dev/",
+      "github_url": "https://github.com/fettahpolat/muhasebe-otomasyonu",
       "cover": "./assets/img/module-ekstre-takip.jpg",
       "summary": "Kredi kartı ekstreleri, banka hesap hareketleri ve cari hesap takibini uçtan uca otomatikleştiren web tabanlı ön muhasebe sistemi. Ödeme takvimi, belge arşivi ve Excel raporlama sunar.",
       "details": [

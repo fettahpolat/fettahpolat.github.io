@@ -15,6 +15,8 @@
   <script>
     // Ders Atölyesi'nin eski adresi: aynı sayfaya yeni adreste devam edilir
     if (/^\/ders-atolyesi(\/|$)/.test(location.pathname)) location.replace('https://atolye.fettahpolat.dev' + (location.pathname.slice(14) || '/') + location.search + location.hash);
+    // Muhasebe Otomasyon'un eski adresi
+    if (/^\/ekstre-takip(\/|$)/.test(location.pathname)) location.replace('https://muhasebe.fettahpolat.dev' + (location.pathname.slice(13) || '/') + location.search + location.hash);
   </script>
 </head>
 <body style="display: grid; place-items: center; padding: 24px;">
@@ -27,7 +29,7 @@
     <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
       <a href="/" class="btn btn-primary">Ana Sayfaya Dön</a>
       <a href="https://atolye.fettahpolat.dev/" class="btn btn-secondary">Ders Atölyesi ↗</a>
-      <a href="/ekstre-takip/" class="btn btn-secondary">Muhasebe Otomasyon ↗</a>
+      <a href="https://muhasebe.fettahpolat.dev/" class="btn btn-secondary">Muhasebe Otomasyon ↗</a>
     </div>
   </main>
 </body>
