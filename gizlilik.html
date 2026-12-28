@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik — Fettah Polat</title>
+  <meta name="description" content="Ders Atölyesi dosya deposunun Google Drive iznini nasıl kullandığını anlatan gizlilik sayfası." />
+  <link rel="canonical" href="https://fettahpolat.dev/gizlilik.html" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/img/favicon-48x48.png" sizes="48x48" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body style="padding: 24px;">
+  <main style="max-width: 720px; margin: 0 auto; background: var(--bg-elevated); border: 1px solid var(--border-hairline); border-radius: var(--radius-lg); padding: 40px 32px; box-shadow: var(--shadow-md);">
+    <h1 style="font-family: var(--font-serif); font-size: 2rem; font-weight: 500; margin-bottom: 12px;">Gizlilik</h1>
+    <p style="color: var(--ink-secondary); line-height: 1.7; margin-bottom: 10px;">Bu sayfa, Ders Atölyesi'nin Google Drive dosya deposunu anlatır. Son güncelleme: 28 Aralık 2026.</p>
+    <h2 style="font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; margin: 28px 0 8px;">Ne yapar?</h2>
+    <p style="color: var(--ink-secondary); line-height: 1.7; margin-bottom: 10px;">Ders Atölyesi, derslerde kullandığım bir web sitesidir. Yönetim panelinden yüklenen ders dosyaları (PDF, video, resim ve benzeri) benim Google Drive hesabımda saklanır ve sitede yetkisi olanlara gösterilir.</p>
+    <h2 style="font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; margin: 28px 0 8px;">Google'dan hangi izni alır?</h2>
+    <p style="color: var(--ink-secondary); line-height: 1.7; margin-bottom: 10px;">Yalnız <span class="mono">drive.file</span> iznini alır. Bu izinle sadece kendi yüklediği dosyaları görebilir, açabilir ve silebilir. Drive'daki öbür dosyalara erişemez. Bağlanan hesabın e-posta adresini bir kez, bağlantının doğru hesapla kurulduğunu göstermek için okur; saklamaz.</p>
+    <h2 style="font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; margin: 28px 0 8px;">Ne saklanır?</h2>
+    <p style="color: var(--ink-secondary); line-height: 1.7; margin-bottom: 10px;">Dosyanın kendisi Google Drive'da durur. Sitenin veritabanında dosyanın adı, türü, boyutu, Drive'daki yeri, yükleyen kişi ve yükleme tarihi tutulur. Bağlantının sürmesi için Google'ın verdiği erişim anahtarı ve hesabın Google'daki kimlik numarası Cloudflare'de saklanır.</p>
+    <h2 style="font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; margin: 28px 0 8px;">Kimlerle paylaşılır?</h2>
+    <p style="color: var(--ink-secondary); line-height: 1.7; margin-bottom: 10px;">Google'dan gelen bilgiler satılmaz, reklam için kullanılmaz ve başkalarına verilmez. Site Google Drive, Cloudflare ve Supabase hizmetleri üzerinde çalışır.</p>
+    <h2 style="font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; margin: 28px 0 8px;">Silme ve izni kaldırma</h2>
+    <p style="color: var(--ink-secondary); line-height: 1.7; margin-bottom: 10px;">Panelden silinen dosya Drive'ın çöp kutusuna gider, Google 30 gün sonra tamamen siler. Verilen izin <a style="text-decoration: underline;" href="https://myaccount.google.com/permissions">Google hesabı izinleri</a> sayfasından istendiği an kaldırılabilir.</p>
+    <h2 style="font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; margin: 28px 0 8px;">İletişim</h2>
+    <p style="color: var(--ink-secondary); line-height: 1.7; margin-bottom: 10px;">Fettah Polat · <a style="text-decoration: underline;" href="mailto:fettah820@gmail.com">fettah820@gmail.com</a></p>
+    <h2 lang="en" style="font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; margin: 28px 0 8px;">Summary in English</h2>
+    <p lang="en" style="color: var(--ink-secondary); line-height: 1.7; margin-bottom: 24px;">Ders Atölyesi stores course files uploaded from its admin panel in the site owner's Google Drive. It uses only the <span class="mono">drive.file</span> scope, so it can access only the files it created. Google user data is not sold, used for advertising or shared with others. Access can be revoked at any time from the Google Account permissions page.</p>
+    <a href="/" class="btn btn-secondary">Ana sayfa</a>
+  </main>
+</body>
+</html>
