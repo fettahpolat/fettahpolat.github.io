@@ -18,7 +18,7 @@
       "featured": true,
       "year": "2026",
       "status": "Yayında",
-      "path": "/ders-atolyesi/",
+      "url": "https://atolye.fettahpolat.dev/",
       "github_url": "https://github.com/fettahpolat/ders-atolyesi",
       "cover": "./assets/img/module-ders-atolyesi.jpg",
       "summary": "Çok öğretmenli, rol ve yetki tabanlı web ders platformu. Akıllı tahta sunumları, sınıf yönetimi, yoklama, öğrenci portfolyosu ve raporlama modüllerini tek arayüzde birleştirir.",

@@ -87,7 +87,7 @@ function renderQuickLauncher() {
               <span class="status-dot" aria-hidden="true"></span>
               <span>${escapeHtml(mod.title)}</span>
             </div>
-            <div class="quick-module-path">fettahpolat.dev${escapeHtml(mod.path || `/${mod.repo}/`)}</div>
+            <div class="quick-module-path">${escapeHtml(mod.url ? new URL(mod.url).host : `fettahpolat.dev${mod.path || `/${mod.repo}/`}`)}</div>
           </div>
           <span class="quick-arrow">${ICONS.arrowUpRight}</span>
         </a>
@@ -138,7 +138,7 @@ function renderModulesGrid() {
       const liveUrl = resolveModuleUrl(mod);
       const isWide = featured.length === 3 && idx === 2;
       const updated = formatRelativeDate(mod.pushed_at);
-      const slugLabel = mod.path || `/${mod.slug}`;
+      const slugLabel = (mod.url && new URL(mod.url).host) || mod.path || `/${mod.slug}`;
       return `
         <article class="module-card ${isWide ? 'wide' : ''}" id="module-card-${escapeHtml(mod.slug)}">
           <div class="module-media">
@@ -236,7 +236,7 @@ function openDrawer(slug) {
   bodyEl.innerHTML = `
     ${mod.cover ? `<div class="drawer-cover"><img src="${escapeHtml(mod.cover)}" alt="${escapeHtml(mod.title)}" decoding="async" /></div>` : ''}
     <div class="module-meta-top">
-      <span class="module-slug">${escapeHtml(mod.path || `/${mod.slug}`)}</span>
+      <span class="module-slug">${escapeHtml((mod.url && new URL(mod.url).host) || mod.path || `/${mod.slug}`)}</span>
       <span class="module-status ${mod.is_github_pages ? '' : 'completed'}">
         ${mod.is_github_pages ? '<span class="status-dot" aria-hidden="true"></span>' : ''}
         ${escapeHtml(mod.status)} · ${escapeHtml(mod.year)}

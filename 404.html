@@ -12,6 +12,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/tokens.css" />
   <link rel="stylesheet" href="/css/app.css" />
+  <script>
+    // Ders Atölyesi'nin eski adresi: aynı sayfaya yeni adreste devam edilir
+    if (/^\/ders-atolyesi(\/|$)/.test(location.pathname)) location.replace('https://atolye.fettahpolat.dev' + (location.pathname.slice(14) || '/') + location.search + location.hash);
+  </script>
 </head>
 <body style="display: grid; place-items: center; padding: 24px;">
   <main style="max-width: 520px; text-align: center; background: var(--bg-elevated); border: 1px solid var(--border-hairline); border-radius: var(--radius-lg); padding: 40px 32px; box-shadow: var(--shadow-md);">
@@ -22,7 +26,7 @@
     </p>
     <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
       <a href="/" class="btn btn-primary">Ana Sayfaya Dön</a>
-      <a href="/ders-atolyesi/" class="btn btn-secondary">Ders Atölyesi ↗</a>
+      <a href="https://atolye.fettahpolat.dev/" class="btn btn-secondary">Ders Atölyesi ↗</a>
       <a href="/ekstre-takip/" class="btn btn-secondary">Muhasebe Otomasyon ↗</a>
     </div>
   </main>
