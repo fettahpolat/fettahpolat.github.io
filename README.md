@@ -5,7 +5,7 @@ Fettah Polat’ın kişisel portfolyo sitesi ve GitHub Pages uygulamalarını te
 ## Mimari Özellikler
 
 - **Çekirdek + Modüller Yaklaşımı:** `fettahpolat.github.io` (özel alan adıyla `fettahpolat.dev`) ana merkezdir. Aynı GitHub hesabındaki tüm GitHub Pages depoları otomatik olarak alt yol olarak çalışır:
-  - `/ders-atolyesi/` → `fettahpolat/ders-atolyesi`
+  - `atolye.fettahpolat.dev` → `fettahpolat/ders-atolyesi`
   - `/ekstre-takip/` → `fettahpolat/ekstre-takip`
   - Yeni açılacak her GitHub Pages projesi `js/github-pages.js` üzerinden otomatik keşfedilir.
 - **Laravel CMS’e Hazır Veri Katmanı:** Tüm içerikler `data/*.json` modellerinden okunur (`docs/LARAVEL_MIGRATION.md`).
@@ -34,6 +34,6 @@ Alan adı DNS panelinizde (Cloudflare / registrar) aşağıdaki kayıtları ekle
 
 Ardından GitHub deposunda **Settings → Pages → Custom domain** alanına `fettahpolat.dev` yazıp **Enforce HTTPS** seçeneğini açın. Bu işlemden sonra tüm GitHub Pages projeleriniz otomatik olarak:
 - `https://fettahpolat.dev/`
-- `https://fettahpolat.dev/ders-atolyesi/`
+- `https://atolye.fettahpolat.dev/`
 - `https://fettahpolat.dev/ekstre-takip/`
 adreslerinden yayınlanacaktır.

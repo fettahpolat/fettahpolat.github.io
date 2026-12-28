@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Taşıma</title></head><body>
+<script>
+/* Ders Atölyesi eskiden bu adreste, /ders-atolyesi/ altındaydı. Yeni adresi bu sayfayı gizli çerçevede açar; tarayıcıda kalan
+   oyun ilerlemesi ve taslaklar yalnız o adrese verilir. Giriş bilgisi verilmez, buradan bir şey silinmez. */
+(function () {
+  if (parent === window) return;
+  var v = {};
+  try {
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (/^(da_|dl:|dfs:)/.test(k) && !/^da_(ogr_|veli|rol|yan_|canli_|kurum_)/.test(k)) v[k] = localStorage.getItem(k);
+    }
+  } catch (e) { return; }
+  parent.postMessage({ da_tasi: v }, 'https://atolye.fettahpolat.dev');
+})();
+</script></body></html>

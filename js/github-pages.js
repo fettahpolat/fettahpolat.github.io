@@ -13,6 +13,7 @@ const GITHUB_USER = 'fettahpolat';
 const PAGES_HOSTS = new Set(['fettahpolat.dev', 'www.fettahpolat.dev', 'fettahpolat.github.io']);
 
 export function resolveModuleUrl(mod) {
+  if (mod.url) return mod.url; // kendi alan adı olan uygulama
   if (!mod.path && !mod.repo) return null;
   const host = window.location.hostname;
   const slugPath = mod.path || `/${mod.repo}/`;
